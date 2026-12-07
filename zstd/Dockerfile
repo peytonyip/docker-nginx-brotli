@@ -51,7 +51,7 @@ ARG CONFIG="\
 	--add-dynamic-module=/usr/src/ngx_http_ipdb_module \
 	"
 
-FROM alpine:3.24.2
+FROM alpine:3.24.4
 #LABEL maintainer="NGINX Docker Maintainers <docker-maint@nginx.com>"
 
 ARG NGINX_VERSION
@@ -145,7 +145,7 @@ RUN \
 	| xargs -r apk info --installed \
 	| sort -u > /tmp/runDeps.txt
 
-FROM alpine:3.24.2
+FROM alpine:3.24.4
 ARG NGINX_VERSION
 
 COPY --from=0 /tmp/runDeps.txt /tmp/runDeps.txt

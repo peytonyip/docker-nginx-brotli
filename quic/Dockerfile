@@ -30,12 +30,12 @@ FROM alpine:3.24.2
 
 LABEL maintainer="nginx With HTTP3"
 
-ARG NGINX_VERSION=1.31.9
+ARG NGINX_VERSION=1.31.10
 
 ARG ALPINE_URL=dl-cdn.alpinelinux.org
 
 ARG MAXMIND_VERSION=1.9.1
-#ARG NGX_BROTLI_COMMIT=9aec15e2aa6feea2113119ba06460af70ab3ea62
+#ARG NGX_BROTLI_COMMIT=9aec15e2aa6feea21.31.10ba06460af70ab3ea62
 
 RUN --mount=type=bind,from=boringssl-builder,source=/usr/src/boringssl,target=/usr/src/boringssl \
   set -x \
